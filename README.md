@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** катет (Issue #1772)
+**Word:** затор (Issue #1773)
 
 ### 6 Letters
-**Word:** обойма (Issue #808)
+**Word:** ідіома (Issue #809)
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
