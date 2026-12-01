@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** кабан (Issue #1774)
+**Word:** вирва (Issue #1775)
 
 ### 6 Letters
-**Word:** стакан (Issue #810)
+**Word:** август (Issue #811)
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
