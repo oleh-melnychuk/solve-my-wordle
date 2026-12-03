@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** пацюк (Issue #1776)
+**Word:** право (Issue #1777)
 
 ### 6 Letters
-**Word:** скриня (Issue #812)
+**Word:** малеча (Issue #813)
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-03*
