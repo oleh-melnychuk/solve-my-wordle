@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** бігун (Issue #1778)
+**Word:** лютня (Issue #1779)
 
 ### 6 Letters
-**Word:** копито (Issue #814)
+**Word:** боягуз (Issue #815)
 
-*Last updated: 2026-12-04*
+*Last updated: 2026-12-05*
