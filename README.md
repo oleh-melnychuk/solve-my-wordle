@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** лютня (Issue #1779)
+**Word:** надра (Issue #1780)
 
 ### 6 Letters
-**Word:** боягуз (Issue #815)
+**Word:** гривня (Issue #816)
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-06*
