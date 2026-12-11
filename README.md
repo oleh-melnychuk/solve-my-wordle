@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** вахта (Issue #1784)
+**Word:** виріз (Issue #1785)
 
 ### 6 Letters
-**Word:** страйк (Issue #820)
+**Word:** комуна (Issue #821)
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-11*
