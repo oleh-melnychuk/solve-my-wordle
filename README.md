@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** виріз (Issue #1785)
+**Word:** палац (Issue #1786)
 
 ### 6 Letters
-**Word:** комуна (Issue #821)
+**Word:** вінчик (Issue #822)
 
-*Last updated: 2026-12-11*
+*Last updated: 2026-12-12*
