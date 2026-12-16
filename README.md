@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** кляча (Issue #1789)
+**Word:** набір (Issue #1790)
 
 ### 6 Letters
-**Word:** баобаб (Issue #825)
+**Word:** бізнес (Issue #826)
 
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-16*
