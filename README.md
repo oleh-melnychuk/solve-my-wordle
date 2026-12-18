@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** кошти (Issue #1791)
+**Word:** поема (Issue #1792)
 
 ### 6 Letters
-**Word:** дублер (Issue #827)
+**Word:** піджак (Issue #828)
 
-*Last updated: 2026-12-17*
+*Last updated: 2026-12-18*
