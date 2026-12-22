@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** лілія (Issue #1795)
+**Word:** хвала (Issue #1796)
 
 ### 6 Letters
-**Word:** кріпак (Issue #831)
+**Word:** калина (Issue #832)
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
