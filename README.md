@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** сяйво (Issue #1798)
+**Word:** ожина (Issue #1799)
 
 ### 6 Letters
-**Word:** піонер (Issue #834)
+**Word:** бобіна (Issue #835)
 
-*Last updated: 2026-12-24*
+*Last updated: 2026-12-25*
