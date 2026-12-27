@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** бабай (Issue #1800)
+**Word:** фальш (Issue #1801)
 
 ### 6 Letters
-**Word:** лібідо (Issue #836)
+**Word:** кобила (Issue #837)
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-27*
