@@ -5,9 +5,9 @@ Word of the day generator for 5-letter and 6-letter words.
 ## Word of the Day
 
 ### 5 Letters
-**Word:** зілля (Issue #1805)
+**Word:** масаж (Issue #1806)
 
 ### 6 Letters
-**Word:** друкар (Issue #841)
+**Word:** легіон (Issue #842)
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
